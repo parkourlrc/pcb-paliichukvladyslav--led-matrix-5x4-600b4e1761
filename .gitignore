@@ -1,0 +1,6 @@
+*.kicad_prl
+gerber/
+.history/
+*.bak
+*.tmp
+*.lck

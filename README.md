@@ -7,4 +7,6 @@ A simple 5x4 LED matrix board based on:
 
 ![3D Preview](mat1.png)
 
+![JLCPCB product](mat_pcb1.jpg)
+
 Designed in KiCad 10.
